@@ -1,0 +1,38 @@
+[
+    {
+        "id":1,
+        "name":"John Doe",
+        "email":"john@gmail.com",
+        "age":30,   
+        "country":"USA"
+
+    },
+    {
+        "id":2,
+        "name":"Jane Smith",
+        "email":"smit@gmail.com",
+        "age":25,   
+        "country":"UK"
+    },
+    {
+        "id":3,
+        "name":"Sam Brown",
+        "email":"brown@gmail.com",
+        "age":28,   
+        "country":"Canada"  
+    },
+    {
+        "id":4,
+        "name":"Lisa White",
+        "email":"White@gmail.com",
+        "age":32,   
+        "country":"Australia"  
+    }, 
+    {
+        "id":5,
+        "name":"Tom Green",
+        "email":"green@gmail.com",
+        "age":29,   
+        "country":"New Zealand"
+    }
+]
